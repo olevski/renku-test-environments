@@ -1,0 +1,16 @@
+name: base
+channels:
+  - nodefaults
+  - conda-forge
+  - pytorch
+  - nvidia
+dependencies:
+  - python=3.6
+  - pytorch=1.9.0
+  - torchvision=0.10.0
+  - cudatoolkit=11.1
+  - pip
+  - pip:
+      - opencv-python
+      - git+https://github.com/cocodataset/panopticapi.git
+      - git+https://github.com/mcordts/cityscapesScripts.git
