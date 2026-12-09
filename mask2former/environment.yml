@@ -5,12 +5,9 @@ channels:
   - pytorch
   - nvidia
 dependencies:
-  - python=3.7
-  - pytorch=1.9.0
-  - torchvision=0.10.0
-  - cudatoolkit=11.1
-  - pip
-  - pip:
-      - opencv-python
-      - git+https://github.com/cocodataset/panopticapi.git
-      - git+https://github.com/mcordts/cityscapesScripts.git
+  - python=3.12
+  - pytorch=*=cuda*
+  - torchvision
+  - transformers
+  - pillow
+  - scipy
